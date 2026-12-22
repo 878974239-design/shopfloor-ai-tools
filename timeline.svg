@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="370" viewBox="0 0 1080 370" role="img" aria-labelledby="title desc">
+  <title id="title">字幕与画面时间轴</title>
+  <desc id="desc">视频在 2 秒从烤鱼切至甜品。字幕 1 错配 600 毫秒，字幕之间重叠 200 毫秒，字幕 2 超片尾 100 毫秒。</desc>
+  <defs>
+    <pattern id="stripes" patternUnits="userSpaceOnUse" width="9" height="9" patternTransform="rotate(35)">
+      <rect width="9" height="9" fill="#fbac7d"/>
+      <path d="M0 0V9" stroke="#cd623f" stroke-width="3"/>
+    </pattern>
+  </defs>
+  <rect width="1080" height="370" rx="18" fill="#102930"/>
+  <g font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">
+    <g fill="#ACC6C8" font-size="17">
+      <text x="36" y="40" letter-spacing="2.5">CAPTION AUDIT   /   01</text>
+      <text x="1038" y="40" text-anchor="end">演示片长 5.0 s</text>
+    </g>
+    <g stroke="#335158" stroke-dasharray="4 5"><path d="M150 86V278M310 86V278M470 86V278M630 86V278M790 86V278M950 86V278"/></g>
+    <g fill="#BDD1D2" font-family="Consolas,monospace" font-size="17" text-anchor="middle">
+      <text x="150" y="77">0 s</text><text x="310" y="77">1 s</text><text x="470" y="77">2 s</text><text x="630" y="77">3 s</text><text x="790" y="77">4 s</text><text x="950" y="77">5 s</text>
+    </g>
+    <path d="M150 95H470V139H150Z" fill="#8ae1c8"/><path d="M472 95H950V139H472Z" fill="#92c6ef"/>
+    <path d="M230 157H470V201H230Z" fill="#8ae1c8"/><path d="M470 157H566V201H470Z" fill="url(#stripes)"/>
+    <path d="M534 219H950V263H534Z" fill="#92c6ef"/><path d="M950 219H966V263H950Z" fill="url(#stripes)"/>
+    <g font-size="20" font-weight="600" fill="#102930" text-anchor="middle">
+      <text x="310" y="124">烤鱼</text><text x="711" y="124">甜品</text><text x="350" y="186">烤鱼</text><text x="742" y="248">甜品</text>
+    </g>
+    <g font-size="20" fill="#e9f3f0"><text x="38" y="124">画面</text><text x="38" y="186">字幕 1</text><text x="38" y="248">字幕 2</text></g>
+    <path d="M534 205V215M534 210H566M566 205V215" fill="none" stroke="#ffe5a6" stroke-width="3"/>
+    <g font-size="19" fill="#ffbd99">
+      <text x="586" y="186">错配 600 ms</text>
+      <path d="M550 268V296H524" fill="none" stroke="#ffe5a6" stroke-width="2"/>
+      <text x="512" y="303" text-anchor="end" fill="#ffe5a6">两条字幕重叠 200 ms</text>
+      <path d="M958 268V296H932" fill="none" stroke="#ffbd99" stroke-width="2"/>
+      <text x="922" y="303" text-anchor="end">超片尾 100 ms</text>
+    </g>
+    <text x="38" y="346" font-size="16" fill="#ACC6C8">时间轴按比例绘制 · 输入为人工标注的镜头表和单轨字幕</text>
+  </g>
+</svg>
